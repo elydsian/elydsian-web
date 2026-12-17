@@ -1,0 +1,12 @@
+Crea aquí una carpeta por proyecto, con el mismo nombre que su "slug" en js/data.js.
+Ejemplo:
+  assets/img/projects/vanir-events/portada.webp
+  assets/img/projects/vanir-events/01.webp
+  assets/img/projects/vanir-events/video-cartel.mp4
+
+Recomendaciones:
+  · Formato WebP o JPG, de 1600 a 2400 px de ancho, menos de 500 KB cada imagen.
+    (squoosh.app las convierte gratis desde el navegador).
+  · Vídeos MP4 (H.264) de menos de 8 MB, sin sonido. Si pesan más, súbelos a Vimeo
+    y usa  { type: "embed", src: "https://player.vimeo.com/video/ID" }.
+  · Nombres sin espacios, tildes ni ñ.

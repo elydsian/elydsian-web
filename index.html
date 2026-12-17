@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es" class="is-loading">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <!-- Título y descripción: se sobrescriben desde js/data.js (meta) -->
+  <title>Elydsian · Lydia Martínez</title>
+  <meta name="description" content="Portfolio de Lydia Martínez (Elydsian): identidad de marca, diseño web y estrategia creativa." />
+  <meta name="theme-color" content="#fcfcfc" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Elydsian · Lydia Martínez" />
+  <meta property="og:description" content="Diseñadora gráfica & creative strategist." />
+  <meta property="og:image" content="assets/img/brand/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="assets/img/brand/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/img/brand/favicon.png" />
+  <link rel="preload" href="assets/fonts/Nohemi-Light.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="assets/fonts/Nohemi-Bold.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- Filtro SVG para los bordes "rasgados" de las etiquetas de la intro -->
+  <svg class="visually-hidden" aria-hidden="true" focusable="false">
+    <filter id="rough" x="-5%" y="-20%" width="110%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n" />
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </svg>
+
+  <!-- =========================================================
+       PANTALLA DE CARGA (ajustes en data.js → loader)
+       ========================================================= -->
+  <div class="loader" data-loader aria-hidden="true">
+    <div class="loader__media" data-loader-media></div>
+    <div class="loader__bar"><span data-loader-bar></span></div>
+    <span class="loader__count" data-loader-count>0</span>
+  </div>
+
+  <!-- =========================================================
+       ENCABEZADO · logo + 3 botones centrados
+       ========================================================= -->
+  <header class="site-header" data-header>
+    <a class="site-header__logo" href="#/" aria-label="Elydsian, ir al inicio">
+      <img src="assets/img/brand/logo-elydsian.png" alt="Elydsian" width="1884" height="561" />
+    </a>
+    <nav class="site-nav" aria-label="Principal">
+      <ul data-nav></ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="view view--home" data-view="home">
+
+      <!-- 1 · HERO · titular, MacBook 3D, textos laterales y botón -->
+      <section class="hero" id="home" aria-label="Inicio">
+        <h1 class="hero__headline" data-hero-headline></h1>
+        <div class="hero__stage" data-stage>
+          <div class="mac-scene" data-mac aria-hidden="true"></div>
+          <img class="hero__fallback" data-mac-fallback alt="MacBook rosa con el logotipo de Elydsian en pantalla" />
+          <p class="hero__side hero__side--left" data-hero-left></p>
+          <p class="hero__side hero__side--right" data-hero-right></p>
+        </div>
+        <a class="roll" data-hero-cta></a>
+      </section>
+
+      <!-- 2 · FRASE INTRODUCTORIA + etiquetas -->
+      <section class="intro" id="intro" aria-label="Presentación">
+        <div class="intro__inner" data-intro></div>
+      </section>
+
+      <!-- 3 · DESTACADOS · fondo negro, tarjetas con scroll horizontal -->
+      <section class="featured" id="featured" aria-labelledby="featured-title" data-featured>
+        <div class="featured__pin">
+          <h2 class="featured__title" id="featured-title" data-featured-title></h2>
+          <p class="featured__hint" data-featured-hint></p>
+          <ul class="featured__track" data-featured-track></ul>
+        </div>
+      </section>
+
+      <!-- 4 · ENFOQUE · carpetas -->
+      <section class="services" id="services" aria-labelledby="services-title">
+        <h2 class="section-title" id="services-title" data-services-title></h2>
+        <ul class="services__list" data-services></ul>
+      </section>
+
+      <!-- 5 · ABOUT · foto, camino de formación y tool kit -->
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about__grid">
+          <div class="about__visual" data-hang>
+            <div class="about__figure hang" data-hang-item>
+              <img class="about__photo" data-about-photo />
+            </div>
+          </div>
+          <div class="about__text">
+            <p class="about__eyebrow" data-about-eyebrow></p>
+            <h2 class="about__title" id="about-title" data-about-title></h2>
+            <div class="about__bio" data-about-bio></div>
+            <!-- Formación: rueda de "cargando" que gira con el scroll -->
+            <div class="edu" data-edu>
+              <div class="edu__pin">
+                <div class="edu__spinner" aria-hidden="true" data-edu-spinner></div>
+                <ol class="edu__list" data-path-list></ol>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="toolkit" data-toolkit>
+          <h3 class="toolkit__title" data-toolkit-title></h3>
+          <div class="toolkit__slot" aria-hidden="true"><span></span></div>
+          <ul class="toolkit__list" data-toolkit-list></ul>
+        </div>
+      </section>
+
+      <!-- 6 · WORK -->
+      <section class="work" id="work" aria-labelledby="work-title">
+        <header class="work__head">
+          <h2 class="section-title" id="work-title" data-work-title></h2>
+        </header>
+        <div class="filters" role="toolbar" aria-label="Filtrar proyectos" data-filters></div>
+        <ul class="work__grid" data-work-grid aria-live="polite"></ul>
+      </section>
+
+      <!-- 7 · CONTACTO -->
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact__visual" data-hang>
+          <div class="hang" data-hang-item>
+            <img data-contact-image loading="lazy" />
+          </div>
+        </div>
+        <div class="contact__body">
+          <p class="contact__accent" data-contact-accent aria-hidden="true"></p>
+          <h2 class="contact__title" id="contact-title" data-contact-title></h2>
+          <p class="contact__text" data-contact-text></p>
+
+          <!-- Formulario: name="contacto" + data-netlify para que Netlify lo detecte -->
+          <form class="form" name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-form novalidate>
+            <input type="hidden" name="form-name" value="contacto" />
+            <input type="hidden" name="servicio" value="" data-service-value />
+            <!-- Asunto del email de aviso: se rellena con el servicio elegido -->
+            <input type="hidden" name="subject" value="Nuevo mensaje desde la web" data-subject />
+            <p class="visually-hidden"><label>No rellenar <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+            <div class="form__row">
+              <label class="field"><span data-label="name"></span><input name="nombre" type="text" autocomplete="name" required /></label>
+              <label class="field"><span data-label="email"></span><input name="email" type="email" autocomplete="email" required /></label>
+            </div>
+            <fieldset class="field field--chips">
+              <legend data-label="service"></legend>
+              <div class="chips" data-service-options></div>
+            </fieldset>
+            <label class="field"><span data-label="message"></span><textarea name="mensaje" rows="4" required></textarea></label>
+            <div class="form__foot">
+              <button class="btn btn--pink" type="submit" data-submit></button>
+              <p class="form__status" role="status" data-form-status></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <!-- CASO DE ESTUDIO · #/proyecto/<slug> -->
+    <div class="view view--case" data-view="case" hidden>
+      <article class="case" data-case></article>
+    </div>
+  </main>
+
+  <!-- PIE · mini mapa, contacto, redes y logotipo gigante -->
+  <footer class="site-footer" data-footer></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/macbook.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

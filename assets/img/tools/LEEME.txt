@@ -1,0 +1,22 @@
+ICONOS OFICIALES DE LAS HERRAMIENTAS
+====================================
+Guarda aquí los iconos oficiales con EXACTAMENTE estos nombres
+(SVG recomendado; si usas PNG, cambia la extensión también en js/data.js → about.tools
+y en js/app.js → BRAND_ICONS):
+
+  illustrator.png     ✓ ya está (también se usa en la carpeta "Identidad de marca")
+  photoshop.png       ✓ ya está
+  indesign.png        ✓ ya está
+  after-effects.png   ✓ ya está
+  premiere-pro.png    ✓ ya está
+  figma.png           ✓ ya está (también se usa en la carpeta "Diseño web")
+  instagram.png       ✓ ya está (se usa en la carpeta "Estrategia creativa")
+
+Dónde descargarlos (versiones actuales, redondeadas):
+  · Adobe: página de recursos de marca/logos de Adobe (busca "Adobe brand logos")
+  · Figma: figma.com/using-the-figma-brand
+  · Instagram: página "Brand resources" de Meta/Instagram
+
+Mientras un archivo no exista, la web muestra una ficha de marca Elydsian
+con las iniciales (Ai, Ps…) o un icono genérico. En cuanto lo añadas,
+aparece el oficial automáticamente, sin tocar código.

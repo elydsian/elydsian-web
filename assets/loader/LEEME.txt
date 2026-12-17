@@ -1,0 +1,4 @@
+Guarda aquí tu animación de carga (MP4, WEBM, GIF, PNG o SVG)
+y escribe su ruta en js/data.js → loader.media, por ejemplo:
+  media: "assets/loader/animacion.mp4",
+Ideal: menos de 2 MB y de 2 a 3 segundos.
